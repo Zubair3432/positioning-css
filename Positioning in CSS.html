@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>CSS</title>
+
+    <style>
+
+div{
+
+    width: 200px;
+    height: 150px;
+  
+   
+}
+
+.relative{
+
+    width: 200px;
+    height: 150px;
+    background-color: #ddff00;
+    border: 2px solid #ff0000;
+    position: relative;
+}
+
+.absolute{
+
+width: 200px;
+height: 150px;
+background-color: #ddff00;
+border: 2px solid #000000;
+position: relative;
+}
+
+.Fixed{
+
+width: 200px;
+height: 150px;
+background-color: #ddff00;
+border: 2px solid #111111;
+position: relative;
+}
+
+
+.sticky{
+
+width: 200px;
+height: 150px;
+background-color: #ddff00;
+border: 2px solid #111111;
+position: sticky;
+}
+
+
+.containerimg{
+
+  position: relative;
+  margin:50px;
+  width: 500px;
+  height: 500px;
+background-color: aqua;
+
+}
+
+.containerimg img{
+
+width: 100%;
+height: 100%;
+object-fit:cover;
+border-radius: 50%;
+border: 3px greenyellow;
+opacity: 0.6;
+transition: opacity 0.3s ease;
+
+}
+
+.containerimg img:hover{
+    opacity: 1;
+}
+
+.overlaytext{
+
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+color: ghostwhite;
+font-size: 26px;
+font-weight: bold;
+text-shadow: 1px 1px 1px raba(0,0,0,0.7);
+pointer-events: none;
+}
+
+
+
+    </style>
+
+
+</head>
+
+<body>
+
+<div>
+
+<h4>div with no position property </h4>
+
+
+
+</div>
+
+    <div class="relative">
+<h4>Relative position property</h4>
+    <div class="absolute">
+<h3>Absolute position property</h3>
+
+
+</div>
+
+<div class="fixed">
+
+<h4>Fixed position property</h4>
+
+</div>
+
+<div class="sticky">
+
+<h4>sticky position property</h4>
+
+
+</div>
+
+<div class="containerimg">
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKYnntkGKndJfNfCsTEPTDdVuEW7oUWL3YTg&s"
+        alt="scenary" width="300" height="400" class="imgopacity">
+
+    <div class="overlaytext">
+
+        Visit Here. Happy Journey
+
+        </div>
+
+
+
+
+
+</body>
+
+
+
+</html>
